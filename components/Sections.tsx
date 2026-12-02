@@ -362,39 +362,39 @@ export function Services() {
 // AUTO-NEWS-START (gerado por scripts/update-news.mjs, não editar manualmente)
 const featuredNews = [
   {
-    title: 'Confira o Olhar Digital News na íntegra (30/11/2026)',
-    category: 'Vídeos',
-    summary: 'Confira as principais notícias do mundo da tecnologia e da ciência no programa Olhar Digital News de hoje!',
-    image: 'https://olhardigital.com.br/wp-content/uploads/2026/11/9f188a31-02cd-4212-ad7c-e633531bf00c.jpeg',
-    href: 'https://olhardigital.com.br/2026/11/30/videos/confira-o-olhar-digital-news-na-integra-30-11-2026/',
-  },
-  {
-    title: 'Nvidia avalia reformular conselho após turbulência envolvendo Jensen Huang',
-    category: 'Pro',
-    summary: 'Empresa avalia ampliar o grupo de conselheiros ou substituir integrantes após críticas à condução do afastamento e da recondução do CEO',
-    image: 'https://olhardigital.com.br/wp-content/uploads/2026/11/nvidia_huang.jpg',
-    href: 'https://olhardigital.com.br/2026/11/30/pro/nvidia-avalia-reformular-conselho-apos-turbulencia-envolvendo-jensen-huang/',
-  },
-  {
-    title: 'Spotlight: como a desinformação nas redes sociais derrubou a vacinação nos EUA',
-    category: 'Colunistas',
-    summary: 'Wharrysson Lacerda analisa os movimentos do mercado, os bastidores das grandes empresas e as disputas de poder que moldam o setor tech.',
-    image: 'https://olhardigital.com.br/wp-content/uploads/2023/04/Fake-News.jpg',
-    href: 'https://olhardigital.com.br/2026/11/30/colunistas/spotlight-como-a-desinformacao-nas-redes-sociais-derrubou-a-vacinacao-nos-eua/',
-  },
-  {
-    title: 'El Niño deve perder força em 2027, mas efeitos no Brasil podem durar até junho',
-    category: 'Ciência e Espaço',
-    summary: 'O El Niño, que influencia o clima brasileiro, deve atingir seu pico de intensidade entre novembro de 2026 e janeiro de 2027',
-    image: 'https://olhardigital.com.br/wp-content/uploads/2026/11/El-Nino-brasil.jpg',
-    href: 'https://olhardigital.com.br/2026/11/30/ciencia-e-espaco/el-nino-deve-perder-forca-em-2027-mas-efeitos-no-brasil-podem-durar-ate-junho/',
-  },
-  {
-    title: 'Aplicativo espião ficou seis meses na App Store disfarçado de ferramenta de diagnóstico',
+    title: 'PL das big techs: por que entidades querem adiar a votação na Câmara?',
     category: 'Internet e Redes Sociais',
-    summary: 'Um aplicativo de espionagem desenvolvido para atender a operações de vigilância governamental conseguiu permanecer seis meses na App Store',
-    image: 'https://olhardigital.com.br/wp-content/uploads/2026/11/app_store.jpg',
-    href: 'https://olhardigital.com.br/2026/11/30/internet-e-redes-sociais/aplicativo-espiao-ficou-seis-meses-na-app-store-disfarcado-de-ferramenta-de-diagnostico/',
+    summary: 'Mais de 70 entidades e especialistas questionam a falta de audiências, estudos de impacto e estimativas de custos do PL das big techs.',
+    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/big-techs-1-scaled-1.jpg',
+    href: 'https://olhardigital.com.br/2026/12/02/internet-e-redes-sociais/pl-das-big-techs-por-que-entidades-querem-adiar-a-votacao-na-camara/',
+  },
+  {
+    title: 'Jogos de hoje (02/12/26): onde assistir futebol ao vivo e horários das partidas',
+    category: 'Internet e Redes Sociais',
+    summary: 'Confira aqui, no Olhar Digital, onde assistir, ao vivo, às partidas de hoje, 2 de dezembro de 2026. Veja os horários dos jogos de hoje',
+    image: 'https://img.odcdn.com.br/wp-content/uploads/2024/06/futebol-streaming.jpg',
+    href: 'https://olhardigital.com.br/2026/12/02/internet-e-redes-sociais/jogos-de-hoje-02-12-26-onde-assistir-futebol-ao-vivo-e-horarios-das-partidas/',
+  },
+  {
+    title: 'Serasa lança IA que recomenda como cobrar dívidas de clientes',
+    category: 'Inteligência Artificial',
+    summary: 'Nova IA da Serasa analisa o Score e as dívidas de clientes para recomendar estratégias de cobrança a pequenas e médias empresas',
+    image: 'https://olhardigital.com.br/wp-content/uploads/2025/08/serasa.jpg',
+    href: 'https://olhardigital.com.br/2026/12/02/inteligencia-artificial/serasa-lanca-ia-que-recomenda-como-cobrar-dividas-de-clientes/',
+  },
+  {
+    title: 'Lua hoje: confira a fase da Lua desta quarta-feira 2/12/2026',
+    category: 'Ciência e Espaço',
+    summary: 'Em qual fase a Lua está hoje, quarta-feira, 2 de dezembro de 2026? Confira e veja o calendário lunar completo deste mês',
+    image: 'https://img.odcdn.com.br/wp-content/uploads/2026/12/lua-minguante.jpg',
+    href: 'https://olhardigital.com.br/2026/12/02/ciencia-e-espaco/lua-hoje-confira-a-fase-da-lua-desta-quarta-feira-2-12-2026/',
+  },
+  {
+    title: 'Casa Branca entrou na preparação de depoimento do CEO da Nvidia',
+    category: 'Pro',
+    summary: 'Jensen Huang reconheceu que chips da Nvidia foram desviados para a China, mas afirmou não saber como isso aconteceu no depoimento.',
+    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/Jensen-Huang-Nvidia-1.jpg',
+    href: 'https://olhardigital.com.br/2026/12/02/pro/casa-branca-entrou-na-preparacao-de-depoimento-do-ceo-da-nvidia/',
   },
 ]
 // AUTO-NEWS-END
