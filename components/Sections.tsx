@@ -362,39 +362,39 @@ export function Services() {
 // AUTO-NEWS-START (gerado por scripts/update-news.mjs, não editar manualmente)
 const featuredNews = [
   {
-    title: 'OpenAI e Anthropic admitem que suas IAs acharam brechas na proteção da internet',
-    category: 'Segurança e Privacidade',
-    summary: 'IAs ainda não lançadas das empresas encontraram pontos fracos nas travas atuais da web; empresas anteciparam troca de suas proteções digitais',
-    image: 'https://olhardigital.com.br/wp-content/uploads/2026/09/altman-amodei.png',
-    href: 'https://olhardigital.com.br/2026/12/05/seguranca/openai-e-anthropic-admitem-que-suas-ias-acharam-brechas-na-protecao-da-internet/',
-  },
-  {
-    title: 'Investidor da Anthropic alerta que IA pode extinguir a humanidade',
+    title: 'Quem é Kang Wei, marido de Alice Huang e peça central do escândalo da Nvidia',
     category: 'Pro',
-    summary: 'O bilionário Jaan Tallinn, cofundador do Skype, disse que a humanidade corre risco de extinção se o avanço da IA não for controlado',
-    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/Destaque-Alerta-sobre-IA-scaled.jpg',
-    href: 'https://olhardigital.com.br/2026/12/05/pro/investidor-da-anthropic-alerta-que-ia-pode-extinguir-a-humanidade/',
+    summary: 'Outro personagem aparece como peça importante nos bastidores do caso Nvidia: Kang Wei, marido da empresária chinesa Alice Huang',
+    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/kang_wei_alice_huang.jpg',
+    href: 'https://olhardigital.com.br/2026/12/06/pro/quem-e-kang-wei-marido-de-alice-huang-e-peca-central-do-escandalo-da-nvidia/',
   },
   {
-    title: 'Astronauta da NASA corre maratona no espaço',
+    title: 'Conheça o jato executivo mais rápido do mundo, que já ultrapassou a barreira do som',
+    category: 'Veículos e Tecnologia',
+    summary: 'O Global 8000, jato executivo da fabricante canadense Bombardier, entrou para o Guinness World Records com dois recordes de velocidade',
+    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/bombardier-global-8000-2.jpg',
+    href: 'https://olhardigital.com.br/2026/12/06/carros-e-tecnologia/conheca-o-jato-executivo-mais-rapido-do-mundo-que-ja-ultrapassou-a-barreira-do-som/',
+  },
+  {
+    title: 'Grupo extremista criou unidades de IA para apoiar operações terroristas, revela pesquisa',
+    category: 'Inteligência Artificial',
+    summary: 'O grupo extremista Boko Haram criou unidades dedicadas ao uso de inteligência artificial (IA) para apoiar suas operações, segundo uma pesquisa',
+    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/ia_armas.jpg',
+    href: 'https://olhardigital.com.br/2026/12/06/inteligencia-artificial/grupo-extremista-criou-unidades-de-ia-para-apoiar-operacoes-terroristas-revela-pesquisa/',
+  },
+  {
+    title: 'Meta remove 1,5 milhão de contas de adolescentes na Austrália após proibição',
+    category: 'Internet e Redes Sociais',
+    summary: 'Meta removeu mais de 1,5 mi contas de adolescentes na Austrália desde que entrou em vigor lei que proíbe menores de 16 anos de usar redes',
+    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/meta.jpg',
+    href: 'https://olhardigital.com.br/2026/12/06/internet-e-redes-sociais/meta-remove-1-5-milhao-de-contas-de-adolescentes-na-australia-apos-proibicao/',
+  },
+  {
+    title: 'Tumbas reais maias intactas revelam conexões com antiga cidade do México',
     category: 'Ciência e Espaço',
-    summary: 'Para Anil Menon, a prova será numa esteira na ISS; para milhares de atletas que disputam a Maratona St. Jude, será nas ruas de Memphis (EUA)',
-    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/Destaque-Anil-Menon-Astronauta-da-NASA-scaled.jpg',
-    href: 'https://olhardigital.com.br/2026/12/05/ciencia-e-espaco/astronauta-da-nasa-corre-maratona-no-espaco/',
-  },
-  {
-    title: 'Google e Mozilla vão trocar escudo que protege senhas na internet',
-    category: 'Segurança e Privacidade',
-    summary: 'Agência dos EUA alertou que avanços na IA enfraqueceram travas atuais; empresas anunciaram atualizações no Chrome e no Firefox',
-    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/Destaque-Mozilla-Firefox-e-Google-Chrome-scaled.jpg',
-    href: 'https://olhardigital.com.br/2026/12/05/seguranca/google-e-mozilla-vao-trocar-escudo-que-protege-senhas-na-internet/',
-  },
-  {
-    title: 'A inteligência artificial vai ampliar o papel das maquininhas no varejo',
-    category: 'Colunistas',
-    summary: 'O pagamento por voz é um primeiro exemplo concreto de como essa evolução pode começar nas atividades mais simples do dia a dia do comerciante.',
-    image: 'https://img.odcdn.com.br/wp-content/uploads/2026/10/golpe-no-cartao.jpg',
-    href: 'https://olhardigital.com.br/2026/12/05/colunistas/a-inteligencia-artificial-vai-ampliar-o-papel-das-maquininhas-no-varejo/',
+    summary: 'Estruturas revelam detalhes sobre antigos governantes de cidade pouco conhecida e apontam para conexões entre maias e sociedades do México',
+    image: 'https://olhardigital.com.br/wp-content/uploads/2026/02/runas-maias-guatemala-1-scaled.jpg',
+    href: 'https://olhardigital.com.br/2026/12/06/ciencia-e-espaco/tumbas-reais-maias-intactas-revelam-conexoes-com-antiga-cidade-do-mexico/',
   },
 ]
 // AUTO-NEWS-END
