@@ -145,7 +145,14 @@ export function buildWhatsAppText(product, hook, link, { priceDrop = false } = {
       : `💰 Por *${product.price}*`,
   )
   if (hasInstallments(product)) lines.push(`💳 ${product.installments}`)
-  lines.push('', `🛒 Comprar: ${link}`, '', '_Preço e estoque podem mudar a qualquer momento._')
+  lines.push(
+    '',
+    `🛒 Comprar: ${link}`,
+    '',
+    `📲 Receba ofertas todo dia no Telegram: ${process.env.NEXT_PUBLIC_TELEGRAM_CHANNEL_URL || 'https://t.me/vitalinotechofertas'}`,
+    '',
+    '_Preço e estoque podem mudar a qualquer momento._',
+  )
 
   return lines.join('\n')
 }

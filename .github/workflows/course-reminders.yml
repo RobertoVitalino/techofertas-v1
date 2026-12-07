@@ -1,0 +1,37 @@
+name: Lembrete de cursos (e-mail)
+
+on:
+  workflow_dispatch:
+    inputs:
+      enviar:
+        description: 'Enviar de verdade? (nao = só simula e mostra quem receberia)'
+        type: choice
+        options: ['nao', 'sim']
+        default: 'nao'
+
+jobs:
+  course-reminders:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      DATABASE_URL: ${{ secrets.DATABASE_URL }}
+      RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+      DEAL_ALERT_FROM_EMAIL: ${{ secrets.DEAL_ALERT_FROM_EMAIL }}
+      NEXT_PUBLIC_SITE_URL: https://www.vitalinotech.com.br
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - name: Simular (ninguém recebe)
+        if: inputs.enviar != 'sim'
+        run: node scripts/send-course-reminders.mjs --dry-run
+
+      - name: Enviar e-mails
+        if: inputs.enviar == 'sim'
+        run: node scripts/send-course-reminders.mjs

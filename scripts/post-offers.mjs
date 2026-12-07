@@ -38,6 +38,27 @@ function discountValue(product) {
   return Number(String(product.discount).replace(/\D/g, '')) || 0
 }
 
+const CHANNEL_URL = process.env.NEXT_PUBLIC_TELEGRAM_CHANNEL_URL || 'https://t.me/vitalinotechofertas'
+
+// Botões que deixam o leitor espalhar a oferta (e o canal) com um toque.
+function shareButtons(product) {
+  const offerText = [
+    `🔥 Olha essa oferta: ${product.title}`,
+    `💰 Por ${product.price}`,
+    `🛒 ${trackedLink(product.id, 'whatsapp')}`,
+    '',
+    `📲 Ofertas todo dia no Telegram: ${CHANNEL_URL}`,
+  ].join('\n')
+  const inviteText = 'Canal com ofertas de tecnologia e achadinhos do Mercado Livre todo dia 👇'
+  return [
+    { text: '💬 Mandar no WhatsApp', url: `https://wa.me/?text=${encodeURIComponent(offerText)}` },
+    {
+      text: '📢 Indicar o canal',
+      url: `https://t.me/share/url?url=${encodeURIComponent(CHANNEL_URL)}&text=${encodeURIComponent(inviteText)}`,
+    },
+  ]
+}
+
 function trackedLink(productId, source) {
   return `${SITE_URL}/ir/${productId}?origem=${source}`
 }
@@ -105,7 +126,10 @@ async function telegram(method, payload) {
 
 async function postToTelegram(product, caption) {
   const reply_markup = {
-    inline_keyboard: [[{ text: '🛒 Ver oferta no Mercado Livre', url: trackedLink(product.id, 'telegram') }]],
+    inline_keyboard: [
+      [{ text: '🛒 Ver oferta no Mercado Livre', url: trackedLink(product.id, 'telegram') }],
+      shareButtons(product),
+    ],
   }
   const photo = telegramPhotoUrl(product.image)
 

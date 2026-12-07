@@ -29,10 +29,29 @@ function buildEmailHtml(customerName, incomplete, certificatePending) {
     incomplete.length > 0
       ? `
         <h2 style="font-size: 16px; margin-top: 28px;">Termine o que você começou</h2>
-        <p style="font-size: 14px; color: #475569;">Você já está no meio do caminho nesses cursos:</p>
+        <p style="font-size: 14px; color: #475569;">Você já deu os primeiros passos nestes cursos gratuitos:</p>
         <table style="width: 100%; border-collapse: collapse;">
           ${incomplete.map((course) => courseLine(course, { showProgress: true })).join('')}
         </table>
+        <div style="margin-top: 20px; padding: 16px 18px; background: #eff6ff; border-radius: 10px;">
+          <p style="margin: 0 0 8px; font-size: 14px; font-weight: bold; color: #0f172a;">
+            Por que vale a pena concluir e emitir o certificado:
+          </p>
+          <ul style="margin: 0; padding-left: 18px; font-size: 14px; color: #334155; line-height: 1.6;">
+            <li><strong>Valoriza seu currículo</strong>: o certificado comprova o que você aprendeu para empresas e processos seletivos.</li>
+            <li><strong>Tem código de verificação</strong>: qualquer pessoa pode confirmar que ele é verdadeiro.</li>
+            <li><strong>Curso gratuito</strong>: as aulas não custam nada, e o certificado sai por um valor acessível no final.</li>
+            <li><strong>No seu ritmo</strong>: seu progresso fica salvo, é só continuar de onde parou.</li>
+          </ul>
+        </div>
+        <p style="font-size: 14px; color: #475569; margin-top: 16px;">
+          Reserve alguns minutos hoje e conclua as aulas que faltam. Ao terminar, o certificado fica disponível na sua conta.
+        </p>
+        <p style="margin-top: 16px;">
+          <a href="${SITE_URL}${incomplete[0].landingHref}" style="background: #16a34a; color: #fff; padding: 12px 20px; border-radius: 8px; text-decoration: none; font-weight: bold; font-size: 14px;">
+            Continuar meu curso
+          </a>
+        </p>
       `
       : ''
 
@@ -47,7 +66,7 @@ function buildEmailHtml(customerName, incomplete, certificatePending) {
           ${certificatePending.map((course) => courseLine(course, { showProgress: false })).join('')}
         </table>
         <p style="margin-top: 16px; font-size: 14px; color: #475569;">
-          Aproveite também para conhecer os outros cursos gratuitos disponíveis.
+          É só entrar na sua conta e clicar em <strong>Emitir certificado</strong>. Depois, aproveite para conhecer os outros cursos gratuitos.
         </p>
       `
       : ''
@@ -107,7 +126,7 @@ export async function sendCourseReminderEmails(reminders, { dryRun = false } = {
     subject:
       reminder.certificatePending.length > 0
         ? 'Parabéns! Emita seu certificado na Vitalino Tech'
-        : 'Falta pouco para terminar seu curso na Vitalino Tech',
+        : 'Falta pouco para o seu certificado na Vitalino Tech',
     html: buildEmailHtml(reminder.name, reminder.incomplete, reminder.certificatePending),
   }))
 
