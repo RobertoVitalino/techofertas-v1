@@ -60,6 +60,7 @@ async function main() {
   const customersWithEnrollment = await prisma.customer.findMany({
     where: { courseEnrollments: { some: {} } },
     select: { id: true, name: true, email: true },
+    orderBy: { id: 'asc' },
   })
 
   const reminders = []

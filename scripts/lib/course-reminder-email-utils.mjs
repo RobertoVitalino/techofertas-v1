@@ -114,7 +114,20 @@ async function sendBatch(emails) {
   }
 }
 
-export async function sendCourseReminderEmails(reminders, { dryRun = false } = {}) {
+const VALID_EMAIL = /^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i
+
+export async function sendCourseReminderEmails(allReminders, { dryRun = false } = {}) {
+  const invalid = allReminders.filter((reminder) => !VALID_EMAIL.test(reminder.email ?? ''))
+  for (const reminder of invalid) console.log(`[ignorado] e-mail inválido: ${reminder.email}`)
+
+  // Lotes por dia (o plano grátis do Resend envia até 100 por dia):
+  // PULAR = quantos da lista já receberam; LIMITE = quantos enviar agora.
+  const skip = Number(process.env.PULAR || 0)
+  const limit = Number(process.env.LIMITE || 0) || Infinity
+  const valid = allReminders.filter((reminder) => VALID_EMAIL.test(reminder.email ?? ''))
+  const reminders = valid.slice(skip, skip + limit)
+  console.log(`Lista: ${valid.length} e-mails válidos. Este envio: do ${skip + 1} ao ${skip + reminders.length}.`)
+
   if (reminders.length === 0) {
     console.log('Nenhum cliente com lembrete pendente. Nada a enviar.')
     return

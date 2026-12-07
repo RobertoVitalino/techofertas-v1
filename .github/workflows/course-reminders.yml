@@ -8,6 +8,12 @@ on:
         type: choice
         options: ['nao', 'sim']
         default: 'nao'
+      limite:
+        description: 'Quantos enviar agora (plano grátis do Resend = 100 por dia)'
+        default: '95'
+      pular:
+        description: 'Quantos da lista já receberam (0 na 1ª vez; 95 no dia seguinte)'
+        default: '0'
 
 jobs:
   course-reminders:
@@ -18,6 +24,8 @@ jobs:
       RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
       DEAL_ALERT_FROM_EMAIL: ${{ secrets.DEAL_ALERT_FROM_EMAIL }}
       NEXT_PUBLIC_SITE_URL: https://www.vitalinotech.com.br
+      LIMITE: ${{ inputs.limite }}
+      PULAR: ${{ inputs.pular }}
     steps:
       - uses: actions/checkout@v4
 
