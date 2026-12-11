@@ -362,39 +362,39 @@ export function Services() {
 // AUTO-NEWS-START (gerado por scripts/update-news.mjs, não editar manualmente)
 const featuredNews = [
   {
-    title: 'Confira o Olhar Digital News na íntegra (09/12/2026)',
+    title: 'The Game Awards 2026: GTA 6 é eleito Jogo do Ano; confira todos os vencedores',
+    category: 'Games e Consoles',
+    summary: 'GTA 6 é eleito Jogo do Ano no The Game Awards 2026 e conquista sete prêmios. Confira a lista de vencedores da cerimônia.',
+    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/The-Game-Awards-The-Game-Awards-2-1-2.webp',
+    href: 'https://olhardigital.com.br/2026/12/11/games-e-consoles/the-game-awards-2026-vencedores-gta-6-jogo-do-ano/',
+  },
+  {
+    title: 'Câmara aprova taxação de big techs e projeto segue para sanção de Lula',
+    category: 'Pro',
+    summary: 'A Câmara dos Deputados aprovou, nesta sexta-feira (11), as alterações feitas pelo Senado no projeto de lei que cria taxação sobre big techs',
+    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/big_techs-1.jpg',
+    href: 'https://olhardigital.com.br/2026/12/11/pro/camara-aprova-taxacao-de-big-techs-e-projeto-segue-para-sancao-de-lula/',
+  },
+  {
+    title: 'Juiz dos EUA determina mudança na classificação etária do TikTok',
+    category: 'Internet e Redes Sociais',
+    summary: 'O TikTok mudará como apresenta seu aplicativo nas lojas digitais do Texas. A plataforma não pode mais se declarar para usuários de 13 anos',
+    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/tiktok_juiz.jpg',
+    href: 'https://olhardigital.com.br/2026/12/10/internet-e-redes-sociais/juiz-dos-eua-determina-mudanca-na-classificacao-etaria-do-tiktok/',
+  },
+  {
+    title: 'Confira o Olhar Digital News na íntegra (10/12/2026)',
     category: 'Vídeos',
     summary: 'Confira as principais notícias do mundo da tecnologia e da ciência no programa Olhar Digital News de hoje!',
-    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/2e1240d2-ade5-40d3-98c6-3d95f9155414.jpeg',
-    href: 'https://olhardigital.com.br/2026/12/09/videos/confira-o-olhar-digital-news-na-integra-09-12-2026/',
+    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/6c805fd4-1e9f-45d8-b634-e5be453c6c2e.jpeg',
+    href: 'https://olhardigital.com.br/2026/12/10/videos/confira-o-olhar-digital-news-na-integra-10-12-2026/',
   },
   {
-    title: 'Câmara aprova imposto de 5% sobre receitas de big techs em pacote fiscal',
-    category: 'Pro',
-    summary: 'Os deputados aprovaram, por 361 votos a 122, o projeto de ajuste fiscal que prevê a criação de um imposto de 5% sobre receitas das big techs',
-    image: 'https://olhardigital.com.br/wp-content/uploads/2026/11/big-techs-1.jpg',
-    href: 'https://olhardigital.com.br/2026/12/09/pro/camara-aprova-imposto-de-5-sobre-receitas-de-big-techs-em-pacote-fiscal/',
-  },
-  {
-    title: 'Ataques hackers tiram sistemas de seguro-desemprego do ar em 7 estados dos EUA',
-    category: 'Segurança e Privacidade',
-    summary: 'Uma onda de ataques cibernéticos atingiu sistemas de seguro-desemprego de pelo menos 17 estados dos Estados Unidos',
-    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/seguranca_eua.jpg',
-    href: 'https://olhardigital.com.br/2026/12/09/seguranca/ataques-hackers-tiram-sistemas-de-seguro-desemprego-do-ar-em-7-estados-dos-eua/',
-  },
-  {
-    title: 'Olhar do Amanhã: Brasil já tem 535 data centers, mas a infraestrutura da IA é nossa?',
+    title: 'Seu Direito Digital: taxa sobre big techs pode encarecer serviços digitais no Brasil?',
     category: 'Colunistas',
-    summary: 'Álvaro Machado Dias, colunista do Olhar Digital News, analisa se o Brasil se tornou atraente para receber data centers.',
-    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/data-center-brasil.jpg',
-    href: 'https://olhardigital.com.br/2026/12/09/colunistas/olhar-do-amanha-brasil-ja-tem-535-data-centers-mas-a-infraestrutura-da-ia-e-nossa/',
-  },
-  {
-    title: 'Senado aprova taxação de streamings; veja o que muda',
-    category: 'Cinema e Streaming',
-    summary: 'O Senado aprovou o projeto de lei que regulamenta serviços de streamings e plataformas de compartilhamento de vídeos no Brasil',
-    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/streamings.jpg',
-    href: 'https://olhardigital.com.br/2026/12/09/cinema-e-streaming/senado-aprova-taxacao-de-streamings-veja-o-que-muda/',
+    summary: 'Leandro Alvarenga, colunista do Olhar Digital News, analisa quais podem ser os impactos do imposto criado pelo Congresso.',
+    image: 'https://olhardigital.com.br/wp-content/uploads/2026/10/redes-sociais.jpg',
+    href: 'https://olhardigital.com.br/2026/12/10/colunistas/seu-direito-digital-taxa-sobre-big-techs-pode-encarecer-servicos-digitais-no-brasil/',
   },
 ]
 // AUTO-NEWS-END
