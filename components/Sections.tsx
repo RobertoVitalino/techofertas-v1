@@ -362,39 +362,39 @@ export function Services() {
 // AUTO-NEWS-START (gerado por scripts/update-news.mjs, não editar manualmente)
 const featuredNews = [
   {
-    title: 'OpenAI perde receita após fracasso do GPT-6.2 e aposta tudo em novo modelo',
-    category: 'Pro',
-    summary: 'A OpenAI ficou abaixo de suas metas internas de receita no quarto trimestre de 2026 em praticamente todas as áreas de negócio',
-    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/openai-1.jpg',
-    href: 'https://olhardigital.com.br/2026/12/11/pro/openai-perde-receita-apos-fracasso-do-gpt-6-2-e-aposta-tudo-em-novo-modelo/',
-  },
-  {
-    title: 'Hackers mantêm acesso a servidores Windows mesmo após atualização',
-    category: 'Segurança e Privacidade',
-    summary: 'Uma vulnerabilidade crítica em sistemas Windows está sendo explorada em larga escala por dezenas de grupos de hackers',
-    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/windows.jpg',
-    href: 'https://olhardigital.com.br/2026/12/11/seguranca/hackers-mantem-acesso-a-servidores-windows-mesmo-apos-atualizacao/',
-  },
-  {
-    title: 'Anthropic adia treinamento de IA após identificar riscos de segurança',
+    title: 'OpenAI apresenta respostas para problemas matemáticos sem solução',
     category: 'Inteligência Artificial',
-    summary: 'A Anthropic decidiu adiar, por pelo menos seis semanas, o treinamento inicial de seu próximo novo modelo de IA',
-    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/anthropic.jpg',
-    href: 'https://olhardigital.com.br/2026/12/11/inteligencia-artificial/anthropic-adia-treinamento-de-ia-apos-identificar-riscos-de-seguranca/',
+    summary: 'OpenAI divulga soluções para cerca de 12 problemas matemáticos, incluindo a Conjectura de Schanuel e a Hipótese de Riemann estendida',
+    image: 'https://olhardigital.com.br/wp-content/uploads/2026/09/openai_.jpg',
+    href: 'https://olhardigital.com.br/2026/12/12/inteligencia-artificial/openai-apresenta-respostas-para-problemas-matematicos-sem-solucao/',
   },
   {
-    title: 'Aneel cria tarifa de energia por horário; veja quem será afetado',
-    category: 'Pro',
-    summary: 'A Agência Nacional de Energia Elétrica (Aneel) aprovou, nesta sexta-feira (11), a criação da chamada tarifa hora certa',
-    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/eletricidade_conta.jpg',
-    href: 'https://olhardigital.com.br/2026/12/11/pro/aneel-cria-tarifa-de-energia-por-horario-veja-quem-sera-afetado/',
-  },
-  {
-    title: 'SpaceX lança foguete com carga secreta para agência de inteligência dos EUA',
+    title: 'Geminídeas: noite de domingo será a melhor para observar a chuva de meteoros até 2028',
     category: 'Ciência e Espaço',
-    summary: 'A SpaceX lançou nesta sexta-feira (11) um foguete Falcon 9 com uma carga confidencial destinada ao órgão NRO',
-    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/spacex_falcon_heavy.jpg',
-    href: 'https://olhardigital.com.br/2026/12/11/ciencia-e-espaco/spacex-lanca-foguete-com-carga-secreta-para-agencia-de-inteligencia-dos-eua/',
+    summary: 'Chuva de meteoros Geminídeas terá condições favoráveis de observação no Brasil na madrugada de 14 de dezembro',
+    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/chuva-de-meteoros-geminideas.jpg',
+    href: 'https://olhardigital.com.br/2026/12/12/ciencia-e-espaco/chuva-de-meteoros-geminideas-atinge-pico-neste-domingo-veja-como-observar/',
+  },
+  {
+    title: 'Covid-19 volta a ganhar força no Brasil e acende alerta',
+    category: 'Medicina e Saúde',
+    summary: 'Covid-19 ganha participação entre casos graves e mortes por SRAG no Brasil. Ministério da Saúde reforça vacinação e prevenção',
+    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/covid-19.jpg',
+    href: 'https://olhardigital.com.br/2026/12/12/medicina-e-saude/covid-19-volta-a-ganhar-forca-no-brasil-e-acende-alerta/',
+  },
+  {
+    title: 'Empresas aéreas europeias sofrem ataques digitais que expõem mais de 575 mil passageiros',
+    category: 'Segurança e Privacidade',
+    summary: 'Ataque à processadora de pagamentos Apexx expôs clientes das empresas Ryanair, Jet2 e Virgin Atlantic; Wizz Air sofreu invasão paralela',
+    image: 'https://olhardigital.com.br/wp-content/uploads/2026/11/aviao-1.jpg',
+    href: 'https://olhardigital.com.br/2026/12/12/seguranca/virgin-atlantic-e-outras-tres-empresas-aereas-sofrem-ataques-digitais-que-expoem-mais-de-575-mil-passageiros/',
+  },
+  {
+    title: 'Nvidia troca venda por aluguel de chips; objetivo é barrar contrabando',
+    category: 'Pro',
+    summary: 'Mudança garante rastreamento rigoroso de hardware e alivia caixa de parceiros menores, mas transfere à gigante o risco da desvalorização tecnológica.',
+    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/Jensen-Huang-Nvidia-1-1.jpg',
+    href: 'https://olhardigital.com.br/2026/12/12/pro/nvidia-troca-venda-por-aluguel-de-chips-objetivo-e-barrar-contrabando/',
   },
 ]
 // AUTO-NEWS-END
