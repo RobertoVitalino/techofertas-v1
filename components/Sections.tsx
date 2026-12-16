@@ -362,39 +362,39 @@ export function Services() {
 // AUTO-NEWS-START (gerado por scripts/update-news.mjs, não editar manualmente)
 const featuredNews = [
   {
-    title: 'Resumo do OD: o limite das IAs; Brasil na astronomia; dicas para o seu amigo secreto',
+    title: 'Nvidia lança modelo de IA que toma decisões sem precisar escrever textos',
     category: 'Inteligência Artificial',
-    summary: 'A velocidade de desenvolvimento da inteligência artificial impressiona. O que será que nos espera? Veja outros destaques do dia.',
-    image: 'https://olhardigital.com.br/wp-content/uploads/2026/01/inteligencia-artificial-humano-1-scaled.jpg',
-    href: 'https://olhardigital.com.br/2026/12/15/inteligencia-artificial/resumo-do-od-o-limite-das-ias-brasil-na-astronomia-dicas-para-o-seu-amigo-secreto/',
+    summary: 'A Nvidia lançou seu primeiro modelo de inteligência artificial (IA) especializado em decisões automatizadas',
+    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/nvidia-5.jpg',
+    href: 'https://olhardigital.com.br/2026/12/16/inteligencia-artificial/nvidia-lanca-modelo-de-ia-que-toma-decisoes-sem-precisar-escrever-textos/',
   },
   {
-    title: 'Lua hoje: confira a fase da Lua desta terça-feira 15/12/2026',
-    category: 'Ciência e Espaço',
-    summary: 'Em qual fase a Lua está hoje, terça-feira, 15 de dezembro de 2026? Confira e veja o calendário lunar completo deste mês',
-    image: 'https://img.odcdn.com.br/wp-content/uploads/2026/06/lua-minguante-2.jpg',
-    href: 'https://olhardigital.com.br/2026/12/15/ciencia-e-espaco/lua-hoje-confira-a-fase-da-lua-desta-terca-feira-15-12-2026/',
-  },
-  {
-    title: 'Por que Proxima b é um dos planetas mais interessantes na busca por vida fora da Terra?',
-    category: 'Astronomia',
-    summary: 'A cerca de quatro anos-luz da Terra, o planeta pode ter água líquida, mas sua estrela representa um desafio para uma possível atmosfera',
-    image: 'https://img.odcdn.com.br/wp-content/uploads/2026/12/Captura-de-tela-2026-12-14-151800.png',
-    href: 'https://olhardigital.com.br/2026/12/15/ciencia-e-espaco/por-que-proxima-b-e-um-dos-planetas-mais-interessantes-na-busca-por-vida-fora-da-terra/',
-  },
-  {
-    title: 'NASA divulga imagens de telescópio com 10 bilhões de pixels; veja como explorar',
-    category: 'Ciência e Espaço',
-    summary: 'A NASA divulgou as primeiras imagens científicas do telescópio espacial Nancy Grace Roman. São 7 registros de diferentes regiões do Universo',
-    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/complexo_nebulosa_carina.jpg',
-    href: 'https://olhardigital.com.br/2026/12/14/ciencia-e-espaco/nasa-divulga-imagens-de-telescopio-com-10-bilhoes-de-pixels-veja-como-explorar/',
-  },
-  {
-    title: 'Confira o Olhar Digital News na íntegra (14/12/2026)',
+    title: 'Confira o Olhar Digital News na íntegra (15/12/2026)',
     category: 'Vídeos',
     summary: 'Confira as principais notícias do mundo da tecnologia e da ciência no programa Olhar Digital News de hoje!',
-    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/e92ccc99-390e-4b30-960a-13540b97f182.jpeg',
-    href: 'https://olhardigital.com.br/2026/12/14/videos/confira-o-olhar-digital-news-na-integra-14-12-2026/',
+    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/Thumbs-Arquivo-Compartilhvel-2.png',
+    href: 'https://olhardigital.com.br/2026/12/15/videos/confira-o-olhar-digital-news-na-integra-15-12-2026/',
+  },
+  {
+    title: 'Fala AI: Tetris pode atrapalhar IAs que tentam invadir sistemas',
+    category: 'Colunistas',
+    summary: 'Roberto Pena Spinelli, colunista do Olhar Digital News, explica como uma ferramenta incomum pode combater ciberataques impulsionados por IA.',
+    image: 'https://olhardigital.com.br/wp-content/uploads/2023/02/shutterstock_1797933301.jpg',
+    href: 'https://olhardigital.com.br/2026/12/15/colunistas/fala-ai-tetris-pode-atrapalhar-ias-que-tentam-invadir-sistemas/',
+  },
+  {
+    title: 'Nvidia: Jensen Huang admite outros relacionamentos com estrangeiras em depoimento',
+    category: 'Pro',
+    summary: 'Jensen Huang, CEO da Nvidia, admitiu ter mantido relações sexuais com outras mulheres estrangeiras além da empresária chinesa Alice Huang',
+    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/jensen_huang-3.jpg',
+    href: 'https://olhardigital.com.br/2026/12/15/pro/nvidia-jensen-huang-admite-outros-relacionamentos-com-estrangeiras-em-depoimento/',
+  },
+  {
+    title: 'EUA querem investir R$ 275 bilhões em infraestrutura de IA para uso militar',
+    category: 'Inteligência Artificial',
+    summary: 'O governo Trump pediu ao Congresso dos EUA cerca de R$ 275 bilhões adicionais para ampliar a capacidade de processamento de IA do Pentágono',
+    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/casa_branca_ia.jpg',
+    href: 'https://olhardigital.com.br/2026/12/15/inteligencia-artificial/eua-querem-investir-r-275-bilhoes-em-infraestrutura-de-ia-para-uso-militar/',
   },
 ]
 // AUTO-NEWS-END
