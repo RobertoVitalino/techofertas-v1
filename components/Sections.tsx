@@ -362,39 +362,39 @@ export function Services() {
 // AUTO-NEWS-START (gerado por scripts/update-news.mjs, não editar manualmente)
 const featuredNews = [
   {
-    title: 'Pesquisador do Google deixa empresa e alerta para risco de um “Chernobyl da IA”',
+    title: 'Anthropic vai restringir pesquisas de IA no próximo modelo Opus',
     category: 'Inteligência Artificial',
-    summary: 'Pesquisador que deixou o Google alerta para os perigos de agentes autônomos de IA e defende mais investimentos em segurança e fiscalização',
-    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/chernobyl-IA.jpg',
-    href: 'https://olhardigital.com.br/2026/12/19/inteligencia-artificial/pesquisador-do-google-deixa-empresa-e-alerta-para-risco-de-um-chernobyl-da-ia/',
+    summary: 'A Anthropic vai bloquear pedidos sobre pré-treinamento no Claude e mudar o treinamento público para limitar avanços nessa área.',
+    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/claude-2.jpg',
+    href: 'https://olhardigital.com.br/2026/12/20/inteligencia-artificial/anthropic-vai-restringir-pesquisas-de-ia-no-proximo-modelo-opus/',
   },
   {
-    title: 'É AMANHÃ! Starship decola pela 16ª vez e busca feito inédito; Olhar Digital transmite ao vivo',
+    title: 'Como o avanço do sarampo nas Américas acende alerta para o Brasil',
+    category: 'Medicina e Saúde',
+    summary: 'Com 59.849 casos nas Américas e 68 no Brasil em 2026, especialistas destacam busca ativa e vacina tríplice viral para evitar surtos.',
+    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/sarampo.jpg',
+    href: 'https://olhardigital.com.br/2026/12/20/medicina-e-saude/como-o-avanco-do-sarampo-nas-americas-acende-alerta-para-o-brasil/',
+  },
+  {
+    title: 'Você já viu? Saiba o que significa o ponto azul no Google Messages',
+    category: 'Olha isso!',
+    summary: 'A bolinha azul no Google Mensagens identifica contatos habilitados para o RCS, protocolo que amplia os recursos das mensagens no Android.',
+    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/google-mensagens.jpg',
+    href: 'https://olhardigital.com.br/2026/12/20/olha-isso/voce-ja-viu-saiba-o-que-significa-o-ponto-azul-no-google-messages/',
+  },
+  {
+    title: 'Ataque hacker afeta abastecimento de supermercados na Austrália',
+    category: 'Segurança e Privacidade',
+    summary: 'Ataque à Woolworths interrompe compras online, afeta o abastecimento e deixa agricultores à procura de compradores para seus produtos.',
+    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/ataque-hacker-3.jpg',
+    href: 'https://olhardigital.com.br/2026/12/20/seguranca/ataque-hacker-afeta-abastecimento-de-supermercados-na-australia/',
+  },
+  {
+    title: 'É HOJE! Starship decola e busca feito inédito; OD transmite',
     category: 'Ciência e Espaço',
-    summary: 'A SpaceX programou o 16º voo da Starship para domingo (20), com uma tentativa inédita de capturar os dois estágios do foguete na torre',
+    summary: 'A SpaceX tenta recuperar o propulsor Super Heavy e a nave Starship na mesma missão, um marco para a reutilização do sistema de lançamento.',
     image: 'https://olhardigital.com.br/wp-content/uploads/2026/11/starship_15.png',
-    href: 'https://olhardigital.com.br/2026/12/19/ciencia-e-espaco/e-amanha-starship-decola-pela-16a-vez-e-busca-feito-inedito-olhar-digital-transmite-ao-vivo/',
-  },
-  {
-    title: 'Da menor árvore de Natal ao maior foguete do mundo: confira os destaques da semana em Ciência',
-    category: 'Ciência e Espaço',
-    summary: 'Também foram destaque em Ciência e Espaço esta semana: chuva de meteoros, buraco perfeito em Marte e muito mais!',
-    image: 'https://img.odcdn.com.br/wp-content/uploads/2026/12/rvore-e-Starship.jpg',
-    href: 'https://olhardigital.com.br/2026/12/19/ciencia-e-espaco/da-menor-arvore-de-natal-ao-maior-foguete-do-mundo-confira-os-destaques-da-semana-em-ciencia/',
-  },
-  {
-    title: 'Jogos de hoje (19/12/26): onde assistir futebol ao vivo e horários das partidas',
-    category: 'Internet e Redes Sociais',
-    summary: 'Confira aqui, no Olhar Digital, onde assistir, ao vivo, às partidas de hoje, 19 de dezembro de 2026. Veja os horários dos jogos de hoje',
-    image: 'https://img.odcdn.com.br/wp-content/uploads/2024/06/futebol-streaming.jpg',
-    href: 'https://olhardigital.com.br/2026/12/19/internet-e-redes-sociais/jogos-de-hoje-19-12-26-onde-assistir-futebol-ao-vivo-e-horarios-das-partidas/',
-  },
-  {
-    title: 'Metade das empresas brasileiras de alto crescimento já tem IA no centro do produto',
-    category: 'Inteligência Artificial',
-    summary: 'Scale-ups são empresas de alto crescimento: aumentam a receita ou o número de funcionários em pelo menos 20% ao ano, por três anos seguidos.',
-    image: 'https://img.odcdn.com.br/wp-content/uploads/2026/12/agentes-de-ia-2.jpg',
-    href: 'https://olhardigital.com.br/2026/12/19/inteligencia-artificial/metade-das-empresas-brasileiras-de-alto-crescimento-ja-tem-ia-no-centro-do-produto/',
+    href: 'https://olhardigital.com.br/2026/12/20/ciencia-e-espaco/e-hoje-starship-decola-e-busca-feito-inedito-od-transmite/',
   },
 ]
 // AUTO-NEWS-END
