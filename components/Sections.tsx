@@ -362,39 +362,39 @@ export function Services() {
 // AUTO-NEWS-START (gerado por scripts/update-news.mjs, não editar manualmente)
 const featuredNews = [
   {
-    title: 'Anthropic vai restringir pesquisas de IA no próximo modelo Opus',
-    category: 'Inteligência Artificial',
-    summary: 'A Anthropic vai bloquear pedidos sobre pré-treinamento no Claude e mudar o treinamento público para limitar avanços nessa área.',
-    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/claude-2.jpg',
-    href: 'https://olhardigital.com.br/2026/12/20/inteligencia-artificial/anthropic-vai-restringir-pesquisas-de-ia-no-proximo-modelo-opus/',
-  },
-  {
-    title: 'Como o avanço do sarampo nas Américas acende alerta para o Brasil',
-    category: 'Medicina e Saúde',
-    summary: 'Com 59.849 casos nas Américas e 68 no Brasil em 2026, especialistas destacam busca ativa e vacina tríplice viral para evitar surtos.',
-    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/sarampo.jpg',
-    href: 'https://olhardigital.com.br/2026/12/20/medicina-e-saude/como-o-avanco-do-sarampo-nas-americas-acende-alerta-para-o-brasil/',
-  },
-  {
-    title: 'Você já viu? Saiba o que significa o ponto azul no Google Messages',
-    category: 'Olha isso!',
-    summary: 'A bolinha azul no Google Mensagens identifica contatos habilitados para o RCS, protocolo que amplia os recursos das mensagens no Android.',
-    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/google-mensagens.jpg',
-    href: 'https://olhardigital.com.br/2026/12/20/olha-isso/voce-ja-viu-saiba-o-que-significa-o-ponto-azul-no-google-messages/',
-  },
-  {
-    title: 'Ataque hacker afeta abastecimento de supermercados na Austrália',
-    category: 'Segurança e Privacidade',
-    summary: 'Ataque à Woolworths interrompe compras online, afeta o abastecimento e deixa agricultores à procura de compradores para seus produtos.',
-    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/ataque-hacker-3.jpg',
-    href: 'https://olhardigital.com.br/2026/12/20/seguranca/ataque-hacker-afeta-abastecimento-de-supermercados-na-australia/',
-  },
-  {
-    title: 'É HOJE! Starship decola e busca feito inédito; OD transmite',
+    title: 'Starship decola para 16º voo de teste com desafio inédito de recuperação dupla',
     category: 'Ciência e Espaço',
-    summary: 'A SpaceX tenta recuperar o propulsor Super Heavy e a nave Starship na mesma missão, um marco para a reutilização do sistema de lançamento.',
-    image: 'https://olhardigital.com.br/wp-content/uploads/2026/11/starship_15.png',
-    href: 'https://olhardigital.com.br/2026/12/20/ciencia-e-espaco/e-hoje-starship-decola-e-busca-feito-inedito-od-transmite/',
+    summary: 'A Starship decolou para seu 16º voo de teste. Desta vez, a SpaceX pretende recuperar os dois estágios usando braços mecânicos',
+    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/lanamento-starship-16.jpg',
+    href: 'https://olhardigital.com.br/2026/12/21/ciencia-e-espaco/starship-decola-para-16o-voo-de-teste-com-desafio-inedito-de-recuperacao-dupla/',
+  },
+  {
+    title: '&#8220;Há muito a fazer&#8221;: Jensen Huang promete reforçar segurança da Nvidia',
+    category: 'Pro',
+    summary: 'Jensen Huang afirma que a Nvidia ainda tem muito a fazer e cita mudanças na supervisão e nos controles de segurança da empresa',
+    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/jensen-huang.jpg',
+    href: 'https://olhardigital.com.br/2026/12/21/pro/ha-muito-a-fazer-jensen-huang-promete-reforcar-seguranca-da-nvidia/',
+  },
+  {
+    title: 'Anthropic lança Claude Opus 5.6 e Sonnet 5.6 com IA 3D',
+    category: 'Inteligência Artificial',
+    summary: 'Anthropic lança Claude Opus 5.6 e Sonnet 5.6 com melhorias profissionais, criação de modelos 3D e novas proteções de segurança',
+    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/claude-opus-sonnet.jpg',
+    href: 'https://olhardigital.com.br/2026/12/21/inteligencia-artificial/anthropic-lanca-claude-opus-5-6-e-sonnet-5-6-com-ia-3d/',
+  },
+  {
+    title: 'Câmara aprova projeto contra obsolescência programada de eletrônicos; entenda',
+    category: 'Pro',
+    summary: 'Projeto aprovado pela Câmara combate a obsolescência programada e exige peças e ferramentas para reparos por cinco anos',
+    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/reparo-eletronicos.jpg',
+    href: 'https://olhardigital.com.br/2026/12/21/pro/camara-aprova-projeto-contra-obsolescencia-programada-de-eletronicos-entenda/',
+  },
+  {
+    title: 'Amazon libera recomendações por IA, mas compras ficam na Alexa',
+    category: 'Inteligência Artificial',
+    summary: 'A Instinct poderá recomendar produtos do catálogo da Amazon nos EUA. Para concluir a compra, o usuário será direcionado à Alexa for Shopping.',
+    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/compras-ia.jpg',
+    href: 'https://olhardigital.com.br/2026/12/21/inteligencia-artificial/amazon-libera-recomendacoes-por-ia-mas-compras-ficam-na-alexa/',
   },
 ]
 // AUTO-NEWS-END
