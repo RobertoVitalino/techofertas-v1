@@ -362,39 +362,39 @@ export function Services() {
 // AUTO-NEWS-START (gerado por scripts/update-news.mjs, não editar manualmente)
 const featuredNews = [
   {
-    title: 'Starship decola para 16º voo de teste com desafio inédito de recuperação dupla',
+    title: 'X fora do ar? Antigo Twitter apresenta instabilidade nesta terça (22)',
+    category: 'Internet e Redes Sociais',
+    summary: 'X apresenta instabilidade nesta terça-feira (22), com usuários relatando falhas no carregamento de imagens e vídeos',
+    image: 'https://olhardigital.com.br/wp-content/uploads/2026/03/x_twitter.jpg',
+    href: 'https://olhardigital.com.br/2026/12/22/internet-e-redes-sociais/x-fora-do-ar-antigo-twitter-apresenta-instabilidade-nesta-terca-22/',
+  },
+  {
+    title: 'Efeitos do El Niño devem persistir mesmo após pico previsto para janeiro',
+    category: 'Clima',
+    summary: 'OMM prevê pico do El Niño em janeiro de 2027, com anomalias de até 3,7 °C no Pacífico e efeitos persistentes sobre o clima global.',
+    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/el-nino-1.jpg',
+    href: 'https://olhardigital.com.br/2026/12/22/ciencia-e-espaco/efeitos-do-el-nino-devem-persistir-mesmo-apos-pico-previsto-para-janeiro/',
+  },
+  {
+    title: 'China, Europa e Japão rejeitam plano dos EUA para chips de IA',
+    category: 'Inteligência Artificial',
+    summary: 'China, UE e Japão rejeitam projeto dos EUA que restringe chips de IA; texto reúne cinco medidas e aguarda decisão de Donald Trump.',
+    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/chips-de-ia-1.jpg',
+    href: 'https://olhardigital.com.br/2026/12/22/inteligencia-artificial/china-europa-e-japao-rejeitam-plano-dos-eua-para-chips-de-ia/',
+  },
+  {
+    title: 'ClickBus confirma ataque hacker e orienta clientes a trocar senhas',
+    category: 'Segurança e Privacidade',
+    summary: 'ClickBus confirma ataque hacker que acessou parte da base de dados e expôs nome e e-mail, mas garante que passagens seguem válidas.',
+    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/clickbus01-1.jpg',
+    href: 'https://olhardigital.com.br/2026/12/22/seguranca/clickbus-confirma-ataque-hacker-e-orienta-clientes-a-trocar-senhas/',
+  },
+  {
+    title: 'Brasileiro identifica como o aquecimento global pode agravar os efeitos de terremotos no Ártico',
     category: 'Ciência e Espaço',
-    summary: 'A Starship decolou para seu 16º voo de teste. Desta vez, a SpaceX pretende recuperar os dois estágios usando braços mecânicos',
-    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/lanamento-starship-16.jpg',
-    href: 'https://olhardigital.com.br/2026/12/21/ciencia-e-espaco/starship-decola-para-16o-voo-de-teste-com-desafio-inedito-de-recuperacao-dupla/',
-  },
-  {
-    title: '&#8220;Há muito a fazer&#8221;: Jensen Huang promete reforçar segurança da Nvidia',
-    category: 'Pro',
-    summary: 'Jensen Huang afirma que a Nvidia ainda tem muito a fazer e cita mudanças na supervisão e nos controles de segurança da empresa',
-    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/jensen-huang.jpg',
-    href: 'https://olhardigital.com.br/2026/12/21/pro/ha-muito-a-fazer-jensen-huang-promete-reforcar-seguranca-da-nvidia/',
-  },
-  {
-    title: 'Anthropic lança Claude Opus 5.6 e Sonnet 5.6 com IA 3D',
-    category: 'Inteligência Artificial',
-    summary: 'Anthropic lança Claude Opus 5.6 e Sonnet 5.6 com melhorias profissionais, criação de modelos 3D e novas proteções de segurança',
-    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/claude-opus-sonnet.jpg',
-    href: 'https://olhardigital.com.br/2026/12/21/inteligencia-artificial/anthropic-lanca-claude-opus-5-6-e-sonnet-5-6-com-ia-3d/',
-  },
-  {
-    title: 'Câmara aprova projeto contra obsolescência programada de eletrônicos; entenda',
-    category: 'Pro',
-    summary: 'Projeto aprovado pela Câmara combate a obsolescência programada e exige peças e ferramentas para reparos por cinco anos',
-    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/reparo-eletronicos.jpg',
-    href: 'https://olhardigital.com.br/2026/12/21/pro/camara-aprova-projeto-contra-obsolescencia-programada-de-eletronicos-entenda/',
-  },
-  {
-    title: 'Amazon libera recomendações por IA, mas compras ficam na Alexa',
-    category: 'Inteligência Artificial',
-    summary: 'A Instinct poderá recomendar produtos do catálogo da Amazon nos EUA. Para concluir a compra, o usuário será direcionado à Alexa for Shopping.',
-    image: 'https://olhardigital.com.br/wp-content/uploads/2026/12/compras-ia.jpg',
-    href: 'https://olhardigital.com.br/2026/12/21/inteligencia-artificial/amazon-libera-recomendacoes-por-ia-mas-compras-ficam-na-alexa/',
+    summary: 'Estudo liderado por brasileiro revela como o aquecimento do Ártico favorece avalanches de rochas após terremotos',
+    image: 'https://img.odcdn.com.br/wp-content/uploads/2026/12/gelo-do-mar-artico.jpg',
+    href: 'https://olhardigital.com.br/2026/12/22/ciencia-e-espaco/estudo-liderado-por-brasileiro-revela-como-aquecimento-global-pode-agravar-efeitos-de-terremotos-no-artico/',
   },
 ]
 // AUTO-NEWS-END
